@@ -1,6 +1,6 @@
 # HermNIC
 
-![HermNIC logo](assets/images/hermnic-logo.png)
+<img src="assets/images/hermnic-logo.png" alt="HermNIC logo" width="260" align="right" />
 
 Cross-platform Rust port of BindProxy (C#/Avalonia), renamed HermNIC: pin a browser's traffic to a specific network interface by running a local HTTP/CONNECT proxy whose outbound sockets are bound to that NIC's IPv4 address, then launching a Chromium-family browser pointed at it.
 
