@@ -1,0 +1,19 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Backup files from rustfmt and editors
+**/*.rs.bk
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
+*.local
