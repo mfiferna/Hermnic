@@ -1,0 +1,14 @@
+[package]
+name = "hermnic-tui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "hermnic"
+path = "src/main.rs"
+
+[dependencies]
+hermnic-core = { path = "../core" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+ratatui = "0.29"
+crossterm = "0.28"
